@@ -5,6 +5,7 @@
 ### Embedded Linux <sup>preview</sup>
 
 * [When creating a new project, why I get warning "The project is open in Docker container now..."](#when-creating-a-new-project-why-i-get-warning-the-project-is-open-in-docker-container-now)?
+* [How can I re-install the device container if it has been messed up?](#)
 
 
 ## FAQ
@@ -18,3 +19,11 @@ If you are already in a project window opened and run command "Azure IoT Device 
 ![Create new project warning](./docs/images/faq/create-new-project-warning.png)
 
 When you see the left bottom status bar with "Dev Container:", it means everything is running in a container instead of your local machine. Currently it is a restriction of the VS Code Remote that you can not spin up a new dev container directly from one existing container. That's why you have to do it manually.
+
+#### How can I re-install the device container if it has been messed up?
+
+Since all changes happen in the dev container, you can delete the entire container in Docker. Next time when you creating the new project, the Device Workbench will set up a new clean container for you. But make sure you have everything done in the container saved.
+
+A simple way in lieu of using Docker CLI command is to use Docker extension within VS Code. Just by searching and installing in VS Code marketplace, then find the container you want to delete, right click on it and select **Remove Container**.
+
+![Delete container](./docs/images/faq/remove-container.png)
