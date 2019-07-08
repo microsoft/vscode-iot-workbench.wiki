@@ -4,7 +4,7 @@
 
 ### Embedded Linux <sup>preview</sup>
 
-* When creating a new project, why I get warning "The project is open in Docker container now..."?
+* [When creating a new project, why I get warning "The project is open in Docker container now..."](#when-creating-a-new-project-why-i-get-warning-the-project-is-open-in-docker-container-now)?
 
 
 ## FAQ
