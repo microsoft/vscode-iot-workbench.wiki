@@ -4,8 +4,8 @@
 
 ### Embedded Linux <sup>preview</sup>
 
-* [When creating a new project, why I get warning "The project is open in Docker container now..."](#when-creating-a-new-project-why-i-get-warning-the-project-is-open-in-docker-container-now)?
-* [How can I re-install the device container if it has been messed up?](#)
+* [When creating a new project, why I get warning "The project is open in Docker container now..."?](#when-creating-a-new-project-why-i-get-warning-the-project-is-open-in-docker-container-now)
+* [How can I re-install the device container if it has been messed up?](#how-can-i-re-install-the-device-container-if-it-has-been-messed-up)
 
 
 ## FAQ
