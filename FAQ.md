@@ -4,7 +4,7 @@
 
 ### Embedded Linux <sup>preview</sup>
 
-* [How does cross-compiling happen in a container?](#)
+* [How does cross-compiling work in a container?](#)
 * [When creating a new project, why I get warning "The project is open in Docker container now..."?](#when-creating-a-new-project-why-i-get-warning-the-project-is-open-in-docker-container-now)
 * [How can I re-install the device container if it has been messed up?](#how-can-i-re-install-the-device-container-if-it-has-been-messed-up)
 
@@ -13,7 +13,7 @@
 
 ### Embedded Linux <sup>preview</sup>
 
-#### How does cross-compiling happen in a container?
+#### How does cross-compiling work in a container?
 
 Cross-compiling in a container is based on [VS Code Remote](https://code.visualstudio.com/docs/remote/containers).
 
