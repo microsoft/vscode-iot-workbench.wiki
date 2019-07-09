@@ -21,7 +21,7 @@ Cross-compiling in a container is based on [VS Code Remote](https://code.visuals
 
 If you are already in a project window opened and run command **Azure IoT Device Workbench: Create Project...** from this window. You will get the warning message **"The project is open in a Docker container now, open a new window and run this command again."**
 
-![Create new project warning](./docs/images/faq/create-new-project-warning.png)
+![Create new project warning](https://github.com/microsoft/vscode-iot-workbench/blob/master/docs/images/faq/create-new-project-warning.png)
 
 When you see the left bottom status bar with "Dev Container:", it means everything is running in a container instead of your local machine. Currently it is a restriction of the VS Code Remote that you can not spin up a new dev container directly from one existing container. That's why you have to do it manually.
 
@@ -31,4 +31,4 @@ Since all changes happen in the dev container, you can delete the entire contain
 
 A simple way in lieu of using Docker CLI command is to use Docker extension within VS Code. Just by searching and installing in VS Code marketplace, then find the container you want to delete, right click on it and select **Remove Container**.
 
-![Delete container](./docs/images/faq/remove-container.png)
+![Delete container](https://github.com/microsoft/vscode-iot-workbench/blob/master/docs/images/faq/remove-container.png)
