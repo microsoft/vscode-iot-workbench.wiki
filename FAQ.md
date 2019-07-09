@@ -7,7 +7,11 @@
 * [How does cross-compiling work in a container?](#how-does-cross-compiling-work-in-a-container)
 * [When creating a new project, why I get warning "The project is open in Docker container now..."?](#when-creating-a-new-project-why-i-get-warning-the-project-is-open-in-docker-container-now)
 * [How can I re-install the device container if it has been messed up?](#how-can-i-re-install-the-device-container-if-it-has-been-messed-up)
+* [How to customize the container to include other apps, libraries and packages?](#)
 
+### Arduino
+
+* [MXChip IoT DevKit FAQs](https://microsoft.github.io/azure-iot-developer-kit/docs/faq/)
 
 ## FAQ
 
@@ -32,3 +36,11 @@ Since all changes happen in the dev container, you can delete the entire contain
 A simple way in lieu of using Docker CLI command is to use Docker extension within VS Code. Just by searching and installing in VS Code marketplace, then find the container you want to delete, right click on it and select **Remove Container**.
 
 ![Delete container](https://github.com/microsoft/vscode-iot-workbench/blob/master/docs/images/faq/remove-container.png)
+
+#### How to customize the container to include other apps, libraries and packages?
+
+We are actively working on making customizing the container so that you can easily include libraries and packages to make your own device specific container.
+
+Currently in order to do that, open `Dockerfile` within `.devcontainer` folder. Follow [Dockerfile reference](https://docs.docker.com/engine/reference/builder/#run) to extend the default container we provide. For example, install the *curl* utility in the container:
+ 
+![Dockerfile](https://github.com/microsoft/vscode-iot-workbench/blob/master/docs/images/faq/dockerfile.png)
