@@ -44,3 +44,5 @@ We are actively working on making customizing the container so that you can easi
 Currently in order to do that, open `Dockerfile` within `.devcontainer` folder. Follow [Dockerfile reference](https://docs.docker.com/engine/reference/builder/#run) to extend the default container we provide. For example, install the *curl* utility in the container:
  
 ![Dockerfile](https://github.com/microsoft/vscode-iot-workbench/blob/master/docs/images/faq/dockerfile.png)
+
+Then, run VS Code command **Remote-Containers: Rebuild Container** to rebuild the container that includes your change.
