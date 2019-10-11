@@ -46,3 +46,30 @@ Currently in order to do that, open `Dockerfile` within `.devcontainer` folder. 
 ![Dockerfile](https://github.com/microsoft/vscode-iot-workbench/blob/master/docs/images/faq/dockerfile.png)
 
 Then, run VS Code command **Remote-Containers: Rebuild Container** to rebuild the container that includes your change.
+
+### Arduino
+
+#### How can I find more samples for the devices?
+
+You can use VS Code command **Azure IoT Device Workbench: Open Examples** to select the device and open the sample gallery page to view and try samples that we created for the device.
+
+<img src="https://raw.githubusercontent.com/microsoft/vscode-iot-workbench/master/docs/images/open-examples.gif" />
+
+#### How to provision Azure services within VS Code?
+
+You can use VS Code command **Azure IoT Device Workbench: Provision Azure Services** to provision Azure service for your current project.
+
+<img src="https://raw.githubusercontent.com/microsoft/vscode-iot-workbench/master/docs/images/provision.gif" />
+
+> Note: 
+> -  When invoking the **Azure IoT Device Workbench: Provision Azure Services...** command with Azure IoT Hub and Azure Functions, by default, Azure Functions use the IoT Hub consumer group of `$Default`. To switch to another consumer group, please follow the [guide](https://docs.microsoft.com/azure/iot-hub/iot-hub-create-through-portal) to create a new consumer group in Azure Portal. Then in the IoT project, modify the following setting in **function.json**:
+    ```
+    "consumerGroup": "[consumer_group_name]"
+    ```
+> -  You can open an existing IoT project after you close it. To do so:
+    -  In the menu of **Visual Studio Code**, choose *File -> Open Workspace...* .
+    -  In file selection panel, navigate to the folder that contains your project and select *{PROJECT_NAME}.code-project*.
+
+        <img src="https://raw.githubusercontent.com/microsoft/vscode-iot-workbench/master/docs/pic/openexisting.png" />
+
+    -  Click **Open**.
