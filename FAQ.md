@@ -12,6 +12,8 @@
 ### Arduino
 
 * [MXChip IoT DevKit FAQs](https://microsoft.github.io/azure-iot-developer-kit/docs/faq/)
+* [How can I find more samples for the devices?](#how-can-i-find-more-samples-for-the-devices)
+* [How to provision Azure services within VS Code?](#how-to-provision-azure-services-within-vs-code)
 
 ## FAQ
 
@@ -70,6 +72,6 @@ You can use VS Code command **Azure IoT Device Workbench: Provision Azure Servic
     -  In the menu of **Visual Studio Code**, choose *File -> Open Workspace...* .
     -  In file selection panel, navigate to the folder that contains your project and select *{PROJECT_NAME}.code-project*.
 
-        <img src="https://raw.githubusercontent.com/microsoft/vscode-iot-workbench/master/docs/pic/openexisting.png" />
+    <img src="https://raw.githubusercontent.com/microsoft/vscode-iot-workbench/master/docs/pic/openexisting.png" />
 
     -  Click **Open**.
