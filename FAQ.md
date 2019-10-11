@@ -71,7 +71,4 @@ You can use VS Code command **Azure IoT Device Workbench: Provision Azure Servic
 > -  You can open an existing IoT project after you close it. To do so:
     -  In the menu of **Visual Studio Code**, choose *File -> Open Workspace...* .
     -  In file selection panel, navigate to the folder that contains your project and select *{PROJECT_NAME}.code-project*.
-
-    <img src="https://raw.githubusercontent.com/microsoft/vscode-iot-workbench/master/docs/pic/openexisting.png" />
-
     -  Click **Open**.
