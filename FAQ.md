@@ -2,6 +2,9 @@
 
 ## Table of Contents
 
+### IoT Plug and Play <sup>preview</sup>
+* [What is the minimal required device C SDK version need for IoT Plug and Play](#)
+
 ### Embedded Linux <sup>preview</sup>
 
 * [How does cross-compiling work in a container?](#how-does-cross-compiling-work-in-a-container)
@@ -16,6 +19,15 @@
 * [How to provision Azure services within VS Code?](#how-to-provision-azure-services-within-vs-code)
 
 ## FAQ
+
+### IoT Plug and Play <sup>preview</sup>
+
+### What is the minimal required device C SDK version need for IoT Plug and Play
+
+Depends how you include the Azure IoT Device C SDK in your project
+
+* Source code: since the IoT Plug and Play is in public preview, you need to clone the [public-preview](https://github.com/Azure/azure-iot-sdk-c/tree/public-preview) branch of the device SDK.
+* Vcpkg: you can use `vcpkg list` to view the version of installed device C SDK. The SDK version should be equal to or above `1.6.5`.
 
 ### Embedded Linux <sup>preview</sup>
 
