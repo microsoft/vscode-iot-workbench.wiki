@@ -2,8 +2,11 @@
 
 ## Table of Contents
 
+### General
+* [Does VS Code Insider version work?](#)
+
 ### IoT Plug and Play <sup>preview</sup>
-* [What is the minimal required device C SDK version need for IoT Plug and Play](#)
+* [What is the minimal required device C SDK version need for IoT Plug and Play](#what-is-the-minimal-required-device-c-sdk-version-need-for-iot-plug-and-play)
 
 ### Embedded Linux <sup>preview</sup>
 
@@ -20,6 +23,12 @@
 
 ## FAQ
 
+### General
+
+#### Does VS Code Insider version work?
+
+We only tested and verified everything is working on the stable version. So the insider version might or might not be working.
+
 ### IoT Plug and Play <sup>preview</sup>
 
 ### What is the minimal required device C SDK version need for IoT Plug and Play
@@ -27,7 +36,7 @@
 Depends how you include the Azure IoT Device C SDK in your project
 
 * Source code: since the IoT Plug and Play is in public preview, you need to clone the [public-preview](https://github.com/Azure/azure-iot-sdk-c/tree/public-preview) branch of the device SDK.
-* Vcpkg: you can use `vcpkg list` to view the version of installed device C SDK. The SDK version should be equal to or above `1.6.5`.
+* Vcpkg: you can use `vcpkg list` to view the version of installed device C SDK. The `azure-iot-sdk-c` version should be equal to or above `2019-11`.
 
 ### Embedded Linux <sup>preview</sup>
 
