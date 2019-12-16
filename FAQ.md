@@ -7,7 +7,7 @@
 
 ### IoT Plug and Play <sup>preview</sup>
 * [What is the minimal required device C SDK version need for IoT Plug and Play?](#what-is-the-minimal-required-device-c-sdk-version-need-for-iot-plug-and-play)
-* [Why got `400` error when running an IoT Plug and Play application?](#)
+* [Why got `400` error when running an IoT Plug and Play application?](#why-got-400-error-when-running-an-iot-plug-and-play-application)
 
 ### Embedded Linux <sup>preview</sup>
 
@@ -32,7 +32,7 @@ We only tested and verified everything is working on the stable version. So the 
 
 ### IoT Plug and Play <sup>preview</sup>
 
-### What is the minimal required device C SDK version need for IoT Plug and Play
+#### What is the minimal required device C SDK version need for IoT Plug and Play
 
 Depends how you include the Azure IoT Device C SDK in your project
 
