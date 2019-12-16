@@ -7,7 +7,8 @@
 
 ### IoT Plug and Play <sup>preview</sup>
 * [What is the minimal required device C SDK version need for IoT Plug and Play?](#what-is-the-minimal-required-device-c-sdk-version-need-for-iot-plug-and-play)
-* [Why got `400` error when running an IoT Plug and Play application?](#why-got-400-error-when-running-an-iot-plug-and-play-application)
+* [Why do I get `400` error when running an IoT Plug and Play application?](#why-do-i-get-400-error-when-running-an-iot-plug-and-play-application)
+* [Why do I get "No usable version of the libssl was found" when generating device code in Ubuntu?](#)
 
 ### Embedded Linux <sup>preview</sup>
 
@@ -39,13 +40,28 @@ Depends how you include the Azure IoT Device C SDK in your project
 * Source code: since the IoT Plug and Play is in public preview, you need to clone the [public-preview](https://github.com/Azure/azure-iot-sdk-c/tree/public-preview) branch of the device SDK.
 * Vcpkg: you can use `vcpkg list` to view the version of installed device C SDK. The `azure-iot-sdk-c` version should be equal to or above `2019-11`.
 
-#### Why got `400` error when running an IoT Plug and Play application?
+#### Why do I get `400` error when running an IoT Plug and Play application?
 
 If you get `400` error when running an IoT Plug and Play application like:
 
 > Info: DigitalTwin Client Core: Processing callback for reported state update.  status=400
 
 Make sure the IoT Hub is created in the North Europe, Central US, and Japan East regions. These are the only [available regions](https://docs.microsoft.com/azure/iot-pnp/overview-iot-plug-and-play#regional-availability) for IoT Plug and Play public preview.
+
+#### Why do I get "No usable version of the libssl was found" when generating device code in Ubuntu?
+
+If you get error of no usable version of the libssl found when generating device code in Ubuntu:
+
+> ...
+> No usable version of the libssl was found
+> [IoT Plug and Play] generate PnP device code failed.
+
+This is because you may run Ubuntu version above 19.04, which by default it installed `libssl` version 1.1.1 or above. The code-gen requires `libssl` version 1.0.x. To solve it, you need to install the older version instead:
+
+```bash
+wget http://archive.ubuntu.com/ubuntu/pool/main/o/openssl1.0/libssl1.0.0_1.0.2n-1ubuntu6_amd64.deb
+sudo dpkg -i libssl1.0.0_1.0.2n-1ubuntu6_amd64.deb
+```
 
 ### Embedded Linux <sup>preview</sup>
 
