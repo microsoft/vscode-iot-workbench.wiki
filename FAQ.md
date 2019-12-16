@@ -8,7 +8,7 @@
 ### IoT Plug and Play <sup>preview</sup>
 * [What is the minimal required device C SDK version need for IoT Plug and Play?](#what-is-the-minimal-required-device-c-sdk-version-need-for-iot-plug-and-play)
 * [Why do I get `400` error when running an IoT Plug and Play application?](#why-do-i-get-400-error-when-running-an-iot-plug-and-play-application)
-* [Why do I get "No usable version of the libssl was found" when generating device code in Ubuntu?](#)
+* [Why do I get "No usable version of the libssl was found" when generating device code in Ubuntu?](#why-do-i-get-no-usable-version-of-the-libssl-was-found-when-generating-device-code-in-ubuntu)
 
 ### Embedded Linux <sup>preview</sup>
 
