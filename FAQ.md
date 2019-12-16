@@ -3,10 +3,11 @@
 ## Table of Contents
 
 ### General
-* [Does VS Code Insider version work?](#)
+* [Does VS Code Insider version work?](#does-vs-code-insider-version-work)
 
 ### IoT Plug and Play <sup>preview</sup>
-* [What is the minimal required device C SDK version need for IoT Plug and Play](#what-is-the-minimal-required-device-c-sdk-version-need-for-iot-plug-and-play)
+* [What is the minimal required device C SDK version need for IoT Plug and Play?](#what-is-the-minimal-required-device-c-sdk-version-need-for-iot-plug-and-play)
+* [Why got `400` error when running an IoT Plug and Play application?](#)
 
 ### Embedded Linux <sup>preview</sup>
 
@@ -37,6 +38,14 @@ Depends how you include the Azure IoT Device C SDK in your project
 
 * Source code: since the IoT Plug and Play is in public preview, you need to clone the [public-preview](https://github.com/Azure/azure-iot-sdk-c/tree/public-preview) branch of the device SDK.
 * Vcpkg: you can use `vcpkg list` to view the version of installed device C SDK. The `azure-iot-sdk-c` version should be equal to or above `2019-11`.
+
+#### Why got `400` error when running an IoT Plug and Play application?
+
+If you get `400` error when running an IoT Plug and Play application like:
+
+> Info: DigitalTwin Client Core: Processing callback for reported state update.  status=400
+
+Make sure the IoT Hub is created in the North Europe, Central US, and Japan East regions. These are the only [available regions](https://docs.microsoft.com/azure/iot-pnp/overview-iot-plug-and-play#regional-availability) for IoT Plug and Play public preview.
 
 ### Embedded Linux <sup>preview</sup>
 
