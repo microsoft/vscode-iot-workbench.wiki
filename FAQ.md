@@ -4,6 +4,7 @@
 
 ### General
 * [Does VS Code Insider version work?](#does-vs-code-insider-version-work)
+* [How to setup Proxy?](#how-to-setup-proxy)
 
 ### IoT Plug and Play <sup>preview</sup>
 * [What is the minimal required device C SDK version need for IoT Plug and Play?](#what-is-the-minimal-required-device-c-sdk-version-need-for-iot-plug-and-play)
@@ -30,6 +31,12 @@
 #### Does VS Code Insider version work?
 
 We only tested and verified everything is working on the stable version. So the insider version might or might not be working.
+
+#### How to setup Proxy?
+
+You can find the vscode Proxy setting by select **File -> Preferences -> Settings** from menu. Then select **Application -> Proxy** section as below.
+
+
 
 ### IoT Plug and Play <sup>preview</sup>
 
