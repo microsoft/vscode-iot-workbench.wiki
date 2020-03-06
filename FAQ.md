@@ -36,7 +36,7 @@ We only tested and verified everything is working on the stable version. So the 
 
 You can find the vscode Proxy setting by select **File -> Preferences -> Settings** from menu. Then select **Application -> Proxy** section as below.
 
-<img />
+[[/images/faq/vscode-proxy.png|vscode proxy]]
 
 Please input your http/https proxy in the proxy box. For example: http://_server_ip_:_port number_.
 
