@@ -36,7 +36,14 @@ We only tested and verified everything is working on the stable version. So the 
 
 You can find the vscode Proxy setting by select **File -> Preferences -> Settings** from menu. Then select **Application -> Proxy** section as below.
 
+<img />
 
+Please input your http/https proxy in the proxy box. For example: http://_server_ip_:_port number_.
+
+Make sure you select **override** in Proxy Support drop down list which is the default selection.
+
+> Note:
+> -  Now vscode only allow you input http proxy, if you want to use socks 5 Proxy you need to set it in your OS proxy settings.
 
 ### IoT Plug and Play <sup>preview</sup>
 
