@@ -115,13 +115,13 @@ Then, run VS Code command **Remote-Containers: Rebuild Container** to rebuild th
 
 You can use VS Code command **Azure IoT Device Workbench: Open Examples** to select the device and open the sample gallery page to view and try samples that we created for the device.
 
-<img src="https://raw.githubusercontent.com/microsoft/vscode-iot-workbench/master/docs/images/open-examples.gif" />
+[[/images/faq/open-examples.gif|Open Examples]]
 
 #### How to provision Azure services within VS Code?
 
 You can use VS Code command **Azure IoT Device Workbench: Provision Azure Services** to provision Azure service for your current project.
 
-<img src="https://raw.githubusercontent.com/microsoft/vscode-iot-workbench/master/docs/images/provision.gif" />
+[[/images/faq/provision.gif|Provision Azure Services]]
 
 > Note: 
 > -  When invoking the **Azure IoT Device Workbench: Provision Azure Services...** command with Azure IoT Hub and Azure Functions, by default, Azure Functions use the IoT Hub consumer group of `$Default`. To switch to another consumer group, please follow the [guide](https://docs.microsoft.com/azure/iot-hub/iot-hub-create-through-portal) to create a new consumer group in Azure Portal. Then in the IoT project, modify the following setting in **function.json**:
